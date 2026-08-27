@@ -4,10 +4,10 @@
 <p>Chromatica lets your players customize their in-game display name with solid colors, gradients, and text formatting through an in-game GUI.</p>
 <h2>Pages</h2>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Commands-and-Permissions.md">Commands &amp; Permissions</a></strong> — every subcommand, alias, and permission node</li>
-<li><strong><a href="https://claude.ai/chat/Configuration.md">Configuration</a></strong> — <code>config.yml</code> and <code>presets.yml</code> reference</li>
-<li><strong><a href="https://claude.ai/chat/Integrations.md">Integrations</a></strong> — hooking Chromatica names into TAB and chat plugins</li>
-<li><strong><a href="https://claude.ai/chat/FAQ.md">FAQ</a></strong> — common questions and troubleshooting</li>
+<li><strong><a href="https://github.com/mrkoszos/chromify/wiki/Commands-and-permissions">Commands &amp; Permissions</a></strong> — every subcommand, alias, and permission node</li>
+<li><strong><a href="https://github.com/mrkoszos/chromify/wiki/Configuration">Configuration</a></strong> — <code>config.yml</code> and <code>presets.yml</code> reference</li>
+<li><strong><a href="https://github.com/mrkoszos/chromify/wiki/Integrations">Integrations</a></strong> — hooking Chromatica names into TAB and chat plugins</li>
+<li><strong><a href="https://github.com/mrkoszos/chromify/wiki/FAQ">FAQ</a></strong> — common questions and troubleshooting</li>
 </ul>
 <h2>Quick Overview</h2>
 
@@ -39,13 +39,6 @@ Menus | Colors, Gradients, Formatting, Presets, Favorites
 </html># Chromatica Wiki
 
 Chromatica lets your players customize their in-game display name with solid colors, gradients, and text formatting through an in-game GUI.
-
-## Pages
-
-- **[[Commands & Permissions](https://claude.ai/chat/Commands-and-Permissions.md)](Commands-and-Permissions.md)** — every subcommand, alias, and permission node
-- **[[Configuration](https://claude.ai/chat/Configuration.md)](Configuration.md)** — `config.yml` and `presets.yml` reference
-- **[[Integrations](https://claude.ai/chat/Integrations.md)](Integrations.md)** — hooking Chromatica names into TAB and chat plugins
-- **[[FAQ](https://claude.ai/chat/FAQ.md)](FAQ.md)** — common questions and troubleshooting
 
 ## Quick Overview
 
