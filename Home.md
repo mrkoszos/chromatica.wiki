@@ -1,6 +1,17 @@
+ird at az egeszbe a chromifyt chromaticara
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1><span>Chromatica Wiki</span></h1><p><span>Chromatica lets your players customize their in-game display name with solid colors, gradients, and text formatting through an in-game GUI.</span></p><h2><span>Pages</span></h2><ul><li><p><a href="https://github.com/mrkoszos/chromatica/wiki/Commands-and-permissions"><strong><span>Commands &amp; Permissions</span></strong></a><span> — every subcommand, alias, and permission node</span></p></li><li><p><a href="https://github.com/mrkoszos/chromatica/wiki/Configuration"><strong><span>Configuration</span></strong></a><span> — </span><code><span>config.yml</span></code><span> and </span><code><span>presets.yml</span></code><span> reference</span></p></li><li><p><a href="https://github.com/mrkoszos/chromatica/wiki/Integrations"><strong><span>Integrations</span></strong></a><span> — hooking Chromatica names into TAB and chat plugins</span></p></li><li><p><a href="https://github.com/mrkoszos/chromatica/wiki/FAQ"><strong><span>FAQ</span></strong></a><span> — common questions and troubleshooting</span></p></li></ul><h2><span>Quick Overview</span></h2>
+<!--StartFragment--><html><head></head><body><h1>Chromatica Wiki</h1>
+<p>Chromatica lets your players customize their in-game display name with solid colors, gradients, and text formatting through an in-game GUI.</p>
+<h2>Pages</h2>
+<ul>
+<li><strong><a href="https://github.com/mrkoszos/chromify/wiki/Commands-and-permissions">Commands &amp; Permissions</a></strong> — every subcommand, alias, and permission node</li>
+<li><strong><a href="https://github.com/mrkoszos/chromify/wiki/Configuration">Configuration</a></strong> — <code>config.yml</code> and <code>presets.yml</code> reference</li>
+<li><strong><a href="https://github.com/mrkoszos/chromify/wiki/Integrations">Integrations</a></strong> — hooking Chromatica names into TAB and chat plugins</li>
+<li><strong><a href="https://github.com/mrkoszos/chromify/wiki/FAQ">FAQ</a></strong> — common questions and troubleshooting</li>
+</ul>
+<h2>Quick Overview</h2>
+
   |  
 -- | --
 Main command | /chromatica (aliases: /chrome, /cf, /namecolor, /nc, /chromify)
@@ -8,18 +19,27 @@ Soft dependency | PlaceholderAPI (optional — enables %chromatica_name% and %ch
 Storage | Per-player YAML files under plugins/Chromatica/playerdata/
 Menus | Colors, Gradients, Formatting, Presets, Favorites
 
-<h2><span>Feature Summary</span></h2><ul><li><p><span>🖌️ Solid colors via hex input (anvil GUI)</span></p></li><li><p><span>🌈 Multi-stop gradients</span></p></li><li><p><span>🔤 Bold / italic / underline / strikethrough</span></p></li><li><p><span>🎁 Configurable presets (</span><code><span>presets.yml</span></code><span>)</span></p></li><li><p><span>⭐ Up to 5 saved favorite styles per player</span></p></li><li><p><span>💬 Chat name rendering out of the box</span></p></li><li><p><span>🔌 PlaceholderAPI support for use in other plugins (tab lists, scoreboards, chat plugins)</span></p></li><li><p><span>🔊 Sound feedback on menu actions</span></p></li><li><p><span>⏱️ Configurable rate limit on style changes</span></p></li><li><p><span>🔎 </span><code><span>/chromatica view &lt;player&gt;</span></code><span> to inspect another player's style </span><em><span>(requires </span></em><code><em><span>chromatica.view</span></em></code><em><span>)</span></em></p></li></ul><blockquote><p><span>Some features on this page (sound effects, rate limit, </span><code><span>/chromatica view</span></code><span>) ship in the config format documented here; check your installed version's changelog if a setting doesn't appear yet.</span></p></blockquote></body></html><!--EndFragment-->
+
+<h2>Feature Summary</h2>
+<ul>
+<li>🖌️ Solid colors via hex input (anvil GUI)</li>
+<li>🌈 Multi-stop gradients</li>
+<li>🔤 Bold / italic / underline / strikethrough</li>
+<li>🎁 Configurable presets (<code>presets.yml</code>)</li>
+<li>⭐ Up to 5 saved favorite styles per player</li>
+<li>💬 Chat name rendering out of the box</li>
+<li>🔌 PlaceholderAPI support for use in other plugins (tab lists, scoreboards, chat plugins)</li>
+<li>🔊 Sound feedback on menu actions</li>
+<li>⏱️ Configurable rate limit on style changes</li>
+<li>🔎 <code>/chromatica view &lt;player&gt;</code> to inspect another player's style <em>(requires <code>chromatica.view</code>)</em></li>
+</ul>
+<blockquote>
+<p>Some features on this page (sound effects, rate limit, <code>/chromatica view</code>) ship in the config format documented here; check your installed version's changelog if a setting doesn't appear yet.</p>
+</blockquote></body></html><!--EndFragment-->
 </body>
 </html># Chromatica Wiki
 
 Chromatica lets your players customize their in-game display name with solid colors, gradients, and text formatting through an in-game GUI.
-
-## Pages
-
-- **[[Commands & Permissions](https://github.com/mrkoszos/chromatica/wiki/Commands-and-permissions)](https://github.com/mrkoszos/chromatica/wiki/Commands-and-permissions)** — every subcommand, alias, and permission node
-- **[[Configuration](https://github.com/mrkoszos/chromatica/wiki/Configuration)](https://github.com/mrkoszos/chromatica/wiki/Configuration)** — `config.yml` and `presets.yml` reference
-- **[[Integrations](https://github.com/mrkoszos/chromatica/wiki/Integrations)](https://github.com/mrkoszos/chromatica/wiki/Integrations)** — hooking Chromatica names into TAB and chat plugins
-- **[[FAQ](https://github.com/mrkoszos/chromatica/wiki/FAQ)](https://github.com/mrkoszos/chromatica/wiki/FAQ)** — common questions and troubleshooting
 
 ## Quick Overview
 
